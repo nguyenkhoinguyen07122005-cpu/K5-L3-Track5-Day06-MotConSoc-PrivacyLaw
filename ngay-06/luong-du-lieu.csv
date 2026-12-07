@@ -1,2 +1,9 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+A1,app_tai_xe,facecheck_sg,anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,"API FaceCheck Pte. Ltd. đặt tại Singapore; ảnh sinh trắc và ảnh căn cước"
+A2,facecheck_sg,kho_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,"Nhà cung cấp trả vector và kết quả khớp về kho CaseCo tại TP.HCM"
+A3,kho_tai_xe,backup_sg,anh_khuon_mat;vector_khuon_mat;ket_qua_khop;thoi_diem_quet;toa_do_gps;toc_do;gia_toc;diem_an_toan;muc_uu_tien,NUOC_NGOAI,BEN_XU_LY,"Sao lưu đám mây hằng đêm sang vùng Singapore; xác nhận phạm vi backup thực tế với hạ tầng"
+B1,app_tai_xe,kho_tai_xe,toa_do_gps;toc_do;gia_toc;tai_xe_id,VN,CASECO,"GPS mỗi giây, gia tốc 50 lần/giây kể cả khi không chở khách"
+B2,kho_tai_xe,safescore_model,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Dữ liệu đầu vào tính điểm an toàn tuần"
+B3,safescore_model,kho_tai_xe,diem_an_toan;muc_uu_tien;tai_xe_id,VN,CASECO,"Điểm làm thay đổi thứ tự nhận chuyến và được dùng cho thưởng/kỷ luật"
+C1,app_tai_xe,sdk_analytics_unknown,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,"SDK bên thứ ba bật mặc định; chưa rõ nơi lưu nên tạm coi là ngoài Việt Nam để đánh giá thận trọng, phải xác minh"
+C2,kho_tai_xe,hr_ops,tai_xe_id;diem_an_toan;muc_uu_tien;thu_nhap_tuan,VN,CASECO,"Bộ phận Thưởng và kỷ luật dùng điểm để xét thưởng tháng và kỷ luật"

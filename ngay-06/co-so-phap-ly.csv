@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,"Vị trí đón trả cần cho việc thực hiện chuyến và tính cước theo thỏa thuận, nhưng chỉ xử lý trong phạm vi chuyến."
+H2,"Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô nhận tiếp thị",KHONG,DONG_Y,DUNG_MUC_DICH;TRACH_NHIEM,"Khách chưa bật lựa chọn tiếp thị nên chưa có đồng ý riêng cho mục đích này và không được dùng lịch sử chuyến để gửi SMS."
+H3,"Đọc danh bạ của khách để gợi ý mời bạn bè, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;AN_TOAN;TRACH_NHIEM,"Ô bật sẵn không phải hành động khẳng định và danh bạ còn chứa dữ liệu của người thứ ba chưa đồng ý."
+H4,"Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu",DUOC,CO_QUAN_NHA_NUOC,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Chỉ cung cấp phần hành trình được yêu cầu khi văn bản hợp lệ, đúng thẩm quyền và giới hạn đúng vụ việc."
+H5,"Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe",KHONG,KHONG_CO,DUNG_MUC_DICH;TOI_THIEU;TRACH_NHIEM,"Bán lịch sử chuyến cho mục đích định giá của bên khác không có căn cứ được nêu và vượt mục đích cung cấp dịch vụ."
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, phòng khi cần",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU;AN_TOAN,"Lưu ảnh sinh trắc vô thời hạn sau khi chấm dứt quan hệ không có mục đích cụ thể hoặc thời hạn hợp lý."
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU;DUNG_MUC_DICH;AN_TOAN,"Nếu dữ liệu thực sự đã tổng hợp không thể nhận diện lại cá nhân thì dùng số liệu tổng hợp để điều phối không xử lý dữ liệu cá nhân."
+H8,"Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân",DUOC,BAO_VE_TINH_MANG,DUNG_MUC_DICH;TOI_THIEU;AN_TOAN,"Khách chủ động kích hoạt SOS trong tình huống cần trợ giúp nên chia sẻ vị trí giới hạn cho người thân nhằm bảo vệ tính mạng và an toàn."

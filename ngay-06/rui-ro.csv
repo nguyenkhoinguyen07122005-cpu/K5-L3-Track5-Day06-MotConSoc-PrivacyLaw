@@ -1,2 +1,8 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Ảnh và vector khuôn mặt bị lộ tại nhà cung cấp hoặc kho,LO_LOT,2,3,"Mã hóa khi truyền và lưu; giới hạn truy cập; cấm dùng lại; xóa ảnh đầu vào trong 24 giờ và kiểm toán xóa vector theo lịch",Trưởng an toàn thông tin,1,2
+R2,Chuyển ảnh sinh trắc và bản sao lưu ra Singapore thiếu hồ sơ hoặc kiểm soát,CHUYEN_NUOC_NGOAI,2,3,"Lập hồ sơ đánh giá chuyển dữ liệu; hợp đồng xử lý và danh sách nhà thầu phụ; xác minh vùng lưu; chặn chuyển trước khi hồ sơ được duyệt",Giám đốc pháp chế,1,3
+R3,Khóa tài khoản hoặc giảm ưu tiên tự động do nhận diện/điểm sai,QUYET_DINH_TU_DONG,3,3,"Không khóa chỉ bằng điểm; xác minh thủ công trước quyết định; thông báo lý do và cho tài xế khiếu nại, rà soát trong 24 giờ",Trưởng vận hành tài xế,2,2
+R4,Thu thập danh bạ ứng dụng GPS ngoài chuyến và gia tốc quá dày,THU_THUA,3,2,"Tắt SDK; bỏ danh bạ và danh sách ứng dụng; chỉ thu GPS khi có chuyến; giảm tần suất cảm biến và lấy mẫu tối thiểu",Giám đốc sản phẩm tài xế,1,2
+R5,Nhà cung cấp tái sử dụng ảnh cho mục đích huấn luyện ngoài kiểm tra danh tính,SAI_MUC_DICH,2,3,"Xóa điều khoản cải thiện mô hình; cấm secondary use bằng hợp đồng; kiểm toán và quyền chấm dứt khi vi phạm",Giám đốc mua sắm công nghệ,1,3
+R6,Ảnh và GPS không có thời hạn lưu nên tồn tại quá lâu,LUU_QUA_HAN,3,3,"Ban hành lịch lưu theo mục đích; xóa ảnh thô sau 24 giờ, vector khi hết nhu cầu xác minh; GPS chi tiết sau 30 ngày trừ hold hợp lệ",Trưởng vận hành tài xế,1,2
+R7,Tài xế không hiểu điểm an toàn hoặc không có cách sửa dữ liệu sai,KHONG_MINH_BACH,2,3,"Công bố tiêu chí và dữ liệu đầu vào; cung cấp kênh khiếu nại; con người rà soát; lưu nhật ký giải trình và sửa dữ liệu",Trưởng quan hệ đối tác tài xế,1,2

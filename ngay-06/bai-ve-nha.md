@@ -1,0 +1,8 @@
+# Bài cá nhân sau buổi · Ngày 7
+
+## Tập dữ liệu chọn: lịch sử chuyến đã loại định danh trực tiếp
+
+1. **Thu thập và căn cứ:** lịch sử chuyến được tạo khi khách đặt và sử dụng dịch vụ, gồm điểm đón/trả, thời gian và mã chuyến. Mục đích ban đầu là điều phối chuyến, hỗ trợ khách và tính cước; căn cứ phù hợp cho phần cần thiết của dịch vụ là thực hiện thỏa thuận theo Luật 91/2025, Điều 19 khoản 1. Cần tách mục đích huấn luyện khỏi mục đích vận hành.
+2. **Huấn luyện có thuộc mục đích ban đầu không?** Không tự động. Huấn luyện mô hình gợi ý điểm đến là mục đích thứ cấp; CaseCo phải xác định cơ sở pháp lý riêng, thông báo rõ, tối thiểu hóa/ẩn danh hóa dữ liệu và nếu dựa trên đồng ý thì xin đồng ý riêng trước khi đưa dữ liệu vào tập huấn luyện. Không lấy sự đồng ý chung cho đặt xe làm căn cứ mặc định.
+3. **Dữ liệu của khách phản đối (Y05) phải ra khỏi đâu?** Trước hết phải ngừng sử dụng và loại khỏi tập huấn luyện đang chuẩn bị. Nếu dữ liệu đã được dùng để huấn luyện, cần đánh giá ảnh hưởng và khả năng tái tạo/ghi nhớ dữ liệu; ưu tiên huấn luyện lại hoặc unlearning nếu có thể chứng minh hiệu quả. Không thể khẳng định chỉ xóa một dòng trong dataset sẽ xóa được ảnh hưởng đã nằm trong trọng số mô hình. Cần ghi nhận quyết định, thông báo kết quả và giữ bằng chứng thực hiện.
+4. **Kỹ thuật tăng cường quyền riêng tư:** dùng differential privacy khi huấn luyện để giới hạn mức ảnh hưởng của một bản ghi cá nhân tới mô hình. Kỹ thuật này không tự bảo vệ khỏi dữ liệu đầu vào thu thập trái căn cứ, dữ liệu nhạy cảm bị lộ trước khi huấn luyện, suy luận từ dữ liệu phụ trợ, hay việc người có quyền truy cập lạm dụng dữ liệu thô.
