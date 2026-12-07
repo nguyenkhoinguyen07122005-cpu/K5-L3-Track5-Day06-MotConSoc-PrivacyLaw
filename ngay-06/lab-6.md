@@ -1,14 +1,14 @@
-# Lab 6 · Ghi kết quả · Nhóm chưa xác nhận
+# Lab 6 · Ghi kết quả · Người thực hiện: Nguyễn Khôi Nguyên · MSSV 2A202603453
 
 ## Chu trình 1 · Cơ sở pháp lý
 
-- Việc nhóm cãi nhau lâu nhất: H7. Kết luận sau khi chữa: nếu số chuyến đã tổng hợp thực sự không thể nhận diện lại cá nhân thì dữ liệu đầu ra không còn là dữ liệu cá nhân; phải kiểm tra nguy cơ tái nhận diện trước khi công bố.
+- Vấn đề cần cân nhắc kỹ: H7. Kết luận sau khi chữa: nếu số chuyến đã tổng hợp thực sự không thể nhận diện lại cá nhân thì dữ liệu đầu ra không còn là dữ liệu cá nhân; phải kiểm tra nguy cơ tái nhận diện trước khi công bố.
 - Một việc cùng dữ liệu nhưng khác mục đích thì khác kết luận: H1 (vị trí để ghép chuyến/tính cước) và H5 (bán lịch sử chuyến cho bảo hiểm định giá phí). Cùng lịch sử/vị trí chuyến nhưng mục đích và bên nhận khác nhau.
 - Màn hình đồng ý duy nhất hợp lệ: B. Màn hình C hỏng ở tính tự nguyện vì tài xế từ chối sẽ không nhận được chuyến; A gộp mục đích và coi tiếp tục sử dụng là đồng ý; D bật sẵn, không có hành động khẳng định và rút qua email quá khó.
 
 ## Chu trình 2 · Yêu cầu của chủ thể
 
-| Yêu cầu | Hạn thực hiện máy tính | Tình trạng máy in | Nhóm có đồng ý không |
+| Yêu cầu | Hạn thực hiện máy tính | Tình trạng máy in | Đánh giá cá nhân |
 |---|---|---|---|
 | Y02 (xóa) | 05/12/2026 (30 ngày vì có bên xử lý/bên thứ ba) | Hoàn thành 04/12, đúng hạn; phản hồi 12/11 trễ 3 ngày so với hạn 09/11 | Có, nhưng phải xóa ở mọi hệ thống/bên nhận thuộc phạm vi, trừ chứng từ kế toán phải giữ |
 | Y05 (phản đối dùng để huấn luyện) | 12/12/2026 (15 ngày) | Chưa hoàn thành; phản hồi 02/12 trễ 1 ngày so với hạn 01/12 | Có; phải dừng dùng và loại dữ liệu khỏi tập huấn luyện |
@@ -21,13 +21,13 @@
 ## Chu trình 3 · k-ẩn danh
 
 - Quy tắc khái quát cho bảng 12 dòng: tuổi theo khoảng 10 năm; giữ quận và giới tính; k mục tiêu = 3, l mục tiêu = 1. Máy in: 12 dòng, 4 nhóm, k = 3, l = 1, bỏ 0 dòng.
-- Nhóm vẫn lộ dù đã 3-ẩn danh: nhóm tuổi 30–39, Quận 3, nữ có ba người nhưng cùng điểm đến “Bệnh viện Ung bướu”; l=1 nghĩa là biết nhóm vẫn suy ra cùng một loại điểm đến. Mục tiêu lab chỉ đặt l≥1, nên kết quả đạt k nhưng không chống được suy luận đồng nhất này.
+- Rủi ro suy luận vẫn còn dù đã 3-ẩn danh: nhóm tuổi 30–39, Quận 3, nữ có ba người nhưng cùng điểm đến “Bệnh viện Ung bướu”; l=1 nghĩa là biết nhóm vẫn suy ra cùng một loại điểm đến. Mục tiêu lab chỉ đặt l≥1, nên kết quả đạt k nhưng không chống được suy luận đồng nhất này.
 
 ## Lab 6 · DPIA
 
 - Số chặng ra nước ngoài máy tìm được: 3 (2 chặng được đặc tả xác nhận: API FaceCheck Singapore và backup Singapore; 1 chặng SDK chưa rõ nơi lưu, tạm coi ngoài Việt Nam để kiểm tra thận trọng) · trường thu thừa sau khi đối chiếu mục đích: `danh_ba_dien_thoai`, `danh_sach_ung_dung`, `ho_ten` nếu đã có `tai_xe_id`, `thoi_diem_quet` ngoài nhật ký tối thiểu, `anh_cccd` ở các lần quét sau xác minh ban đầu; GPS/tốc độ/gia tốc ngoài chuyến cũng phải loại hoặc giới hạn.
 - Rủi ro còn lại cao nhất sau biện pháp: 4/9 (quyết định tự động bất lợi) · kết luận trong `dpia.md`: DUNG triển khai hiện trạng; chỉ xem xét lại khi đáp ứng đủ điều kiện kiểm soát, căn cứ pháp lý, giảm thu thập, chuyển dữ liệu và quyền khiếu nại. Script không báo trường thu thừa vì P6 đã khai báo hai trường SDK; tuy nhiên P6 đang có `KHONG_CO`, nên việc thu danh bạ/danh sách ứng dụng vẫn phải dừng, không được coi là đã hợp pháp chỉ vì có dòng trong bảng mục đích.
-- Câu hỏi nhóm muốn gửi Pháp chế: FaceCheck có căn cứ nào ngoài sự đồng ý để xử lý sinh trắc bắt buộc khi tài xế từ chối sẽ mất quyền nhận chuyến; và SafeScore có thể dùng dữ liệu vị trí/cảm biến theo Điều 19 trong phạm vi nào mà không biến thỏa thuận dịch vụ thành sự đồng ý ép buộc?
+- Câu hỏi cần gửi Pháp chế: FaceCheck có căn cứ nào ngoài sự đồng ý để xử lý sinh trắc bắt buộc khi tài xế từ chối sẽ mất quyền nhận chuyến; và SafeScore có thể dùng dữ liệu vị trí/cảm biến theo Điều 19 trong phạm vi nào mà không biến thỏa thuận dịch vụ thành sự đồng ý ép buộc?
 
 **Kết luận:** Đã hoàn thiện các file theo đặc tả và chạy kiểm tra hình thức; các điểm pháp lý được đánh dấu cần Pháp chế xác nhận trước khi CaseCo triển khai thực tế.
 

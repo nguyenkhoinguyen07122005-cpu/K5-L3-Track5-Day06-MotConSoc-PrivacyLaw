@@ -1,4 +1,4 @@
-# Capstone · Bản nháp DPIA · Nhóm chưa xác nhận
+# Capstone · Bản nháp DPIA · Người thực hiện: Nguyễn Khôi Nguyên · MSSV 2A202603453
 
 ## 1 · Mô tả
 
@@ -42,5 +42,5 @@ Không có chặng ra nước ngoài được xác nhận trong catalog. Nếu n
 
 - Kết luận: CHAP_NHAN_CO_DIEU_KIEN.
 - Điều kiện: phải thông báo và xin đồng ý riêng cho ghi âm; cung cấp phương án ghi chú thay thế; giới hạn mục đích CSKH/khiếu nại; ban hành lịch lưu và xóa; phân quyền nghe lại; xác minh nhà cung cấp, nơi lưu và hợp đồng trước khi xử lý.
-- Soát chéo: owner nghiệp vụ trong DPIA phải trùng owner trong RACI, catalog và phân loại dữ liệu; Data Engineering/IT chỉ là custodian, không phải owner nghiệp vụ. Cần đối chiếu tên chức danh thực tế của nhóm trước khi nộp Checkpoint.
+- Soát chéo: owner nghiệp vụ trong DPIA phải trùng owner trong RACI, catalog và phân loại dữ liệu; Data Engineering/IT chỉ là custodian, không phải owner nghiệp vụ. Cần đối chiếu tên chức danh thực tế trong CaseCo trước khi nộp Checkpoint.
 - Người ký: Giám đốc CSKH (owner nghiệp vụ); DPO/Người phụ trách bảo vệ dữ liệu cá nhân rà soát.

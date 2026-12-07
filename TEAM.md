@@ -1,30 +1,24 @@
-# TEAM · Track 5 · Day 06
+# Thông tin thực hiện · Track 5 · Day 06
 
-- **Tên nhóm:** BaConSoc (theo tên repository nhóm)
-- **Lớp:** L3-4 (theo trang khóa học)
-- **Nhóm đọc chéo DPIA của chúng tôi:** Chưa được phân công/ghi nhận
+- **Hình thức:** Cá nhân
+- **Họ và tên:** Nguyễn Khôi Nguyên
+- **MSSV:** 2A202603453
+- **Lớp:** L3
+- **GitHub:** nguyenkhoinguyen07122005-cpu
+- **Nhóm đọc chéo DPIA:** Không áp dụng; chưa được phân công nhóm đọc chéo.
 
-## Thành viên
+## Phạm vi công việc
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV theo hướng dẫn repo.
+| Hạng mục | Người thực hiện | Ghi chú |
+|---|---|---|
+| Chu trình 1 · Cơ sở pháp lý | Nguyễn Khôi Nguyên | Tự thực hiện |
+| Chu trình 2 · Yêu cầu của chủ thể | Nguyễn Khôi Nguyên | Tự thực hiện |
+| Chu trình 3 · k-ẩn danh | Nguyễn Khôi Nguyên | Tự thực hiện |
+| Lab 6 · DPIA | Nguyễn Khôi Nguyên | Tự thực hiện |
+| Capstone · Bản nháp DPIA | Nguyễn Khôi Nguyên | Tự thực hiện và kiểm tra |
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | nguyenkhoinguyen07122005-cpu | | | Hoàn thiện chu trình 1–3, DPIA FaceCheck/SafeScore, lab-6 và kiểm tra labkit |
-| 2 | | | | Chưa có thông tin thành viên |
+## Tự đánh giá
 
-## Vai trong ba chu trình và Lab 6
-
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | nguyenkhoinguyen07122005-cpu | Thành viên nhóm cần xác nhận | nguyenkhoinguyen07122005-cpu |
-| Chu trình 2 · yêu cầu của chủ thể | nguyenkhoinguyen07122005-cpu | Thành viên nhóm cần xác nhận | nguyenkhoinguyen07122005-cpu |
-| Chu trình 3 · k-ẩn danh | nguyenkhoinguyen07122005-cpu | Thành viên nhóm cần xác nhận | nguyenkhoinguyen07122005-cpu |
-| Lab 6 | nguyenkhoinguyen07122005-cpu | Thành viên nhóm cần xác nhận | nguyenkhoinguyen07122005-cpu |
-
-## INDIVIDUAL
-
-### @nguyenkhoinguyen07122005-cpu
-
-- Việc đã làm: Hoàn thiện các bảng cơ sở pháp lý, đồng ý, bản đồ mục đích, khái quát dữ liệu, luồng dữ liệu, mục đích, rủi ro và báo cáo DPIA; chạy các script kiểm tra.
-- Điều học được: Cùng một dữ liệu có thể có kết luận khác nhau tùy mục đích; quyền rút đồng ý/xóa phải theo lineage tới các bản sao và bên nhận; k-anonymity không tự bảo đảm chống suy luận nếu l=1.
+- **Công việc đã thực hiện:** Hoàn thiện các bảng cơ sở pháp lý, đồng ý, bản đồ mục đích, khái quát dữ liệu, luồng dữ liệu, mục đích, rủi ro và báo cáo DPIA; thực hiện kiểm tra bằng các script của labkit.
+- **Điều học được:** Cùng một dữ liệu có thể có kết luận khác nhau tùy mục đích xử lý; quyền rút đồng ý/xóa phải được theo dõi qua lineage tới các bản sao và bên nhận; k-anonymity không tự bảo đảm chống suy luận nếu l=1.
+- **Kiểm tra chéo:** Không có thành viên khác được phân công kiểm tra chéo. Các nội dung cần xác nhận pháp lý được ghi rõ để Pháp chế xem xét, không tự kết luận thay cơ quan chuyên môn.
